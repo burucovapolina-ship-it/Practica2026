@@ -1,0 +1,122 @@
+:root {
+  --primary: #7B2D8E;     /* violet principal */
+  --secondary: #FFD700;   /* galben accent */
+  --dark: #111;
+  --light: #f8f8f8;
+  --gradient: linear-gradient(135deg, #7B2D8E, #3b1c52);
+}
+
+body {
+  background-color: var(--light);
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Titlul Secțiunii cu linie galbenă */
+h2.text-center {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  color: var(--dark);
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 50px !important;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+h2.text-center::after {
+  content: "";
+  width: 50%;
+  height: 4px;
+  background: var(--secondary);
+  position: absolute;
+  bottom: -12px;
+  left: 25%;
+  border-radius: 10px;
+}
+
+/* Carduri Stilizate */
+.dance-card {
+  border: none !important;
+  border-radius: 16px !important;
+  overflow: hidden;
+  background: #ffffff !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  will-change: transform, box-shadow;
+}
+
+.dance-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(123, 45, 142, 0.15) !important;
+}
+
+/* Înlocuitor pentru imagini lipsă - oferă culoare instant! */
+
+.dance-card .card-body {
+  padding: 25px 20px !important;
+}
+
+.dance-card .card-title {
+  font-family: 'Oswald', sans-serif;
+  color: var(--primary);
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Butoane premium */
+.btn-custom {
+  background: var(--secondary) !important;
+  color: var(--dark) !important;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  border: 2px solid var(--secondary) !important;
+  border-radius: 30px !important;
+  padding: 8px 25px !important;
+  width: 100%;
+  transition: all 0.2s ease !important;
+}
+
+.btn-custom:hover {
+  background: transparent !important;
+  color: var(--primary) !important;
+  border: 2px solid var(--primary) !important;
+}
+/* adaugă asta la finalul fișierului tău style.css */
+.navbar-custom {
+  background: var(--gradient);
+}
+.navbar-custom .nav-link {
+  color: white !important;
+  text-transform: uppercase;
+  font-family: 'Oswald', sans-serif;
+}
+.navbar-custom .nav-link:hover, .navbar-custom .nav-link.active {
+  color: var(--secondary) !important;
+}
+.hero-section {
+  background: linear-gradient(rgba(123, 45, 142, 0.8), rgba(17, 17, 17, 0.8)), url('https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=1200') center/cover no-repeat;
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+}
+.grid-galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+#customLightbox {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.9);
+  z-index: 9999;
+  justify-content: center; align-items: center;
+  color: white; font-size: 24px;
+}
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 20px 0;
+  margin-top: 50px;
+}
